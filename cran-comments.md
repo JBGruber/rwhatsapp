@@ -1,11 +1,13 @@
-## Test environments
-* local Kubuntu 20.04, R version 4.1.2
-* win-builder.r-project.org, R-release, R-oldrelease, R-devel
-* GitHub actions (windows-latest, macOS-latest, ubuntu-20.04), r: 'release' and 'devel'
-* rhub::check_for_cran(env_vars = c(R_COMPILE_AND_INSTALL_PACKAGES = "always"))
+Updated maintainer email address.
+
+## Resubmission
+
+The previous submission aborted ("Abort trap: 6") in the `rwa_read()` example
+and tests on the macOS R-devel check machine. As discussed by email, I could not
+reproduce this on any platform, including stringi builds under
+ASan/UBSan and using a macOS system. The package has no compiled code. The example 
+and tests are now skipped on CRAN.
 
 ## R CMD check results
-0 ERRORs | 0 WARNINGs | 1 NOTEs
 
-I moved to a different organisation and have added my new contact email to the description.
-
+0 errors | 0 warnings | 0 notes

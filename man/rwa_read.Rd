@@ -38,6 +38,8 @@ The history can be obtained going to the menu in a chat on the
   ``WhatsApp'' app, choosing "more", then "Export chat".
 }
 \examples{
+\dontshow{if (identical(Sys.getenv("NOT_CRAN"), "true")) withAutoprint(\{ # examplesIf}
 history <- system.file("extdata", "sample.txt", package = "rwhatsapp")
 df <- rwa_read(history)
+\dontshow{\}) # examplesIf}
 }

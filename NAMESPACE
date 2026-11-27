@@ -5,10 +5,16 @@ S3method(lookup_emoji,data.frame)
 export(lookup_emoji)
 export(rwa_read)
 import(stringi)
-importFrom(stringi,stri_replace_all_charclass)
-importFrom(stringi,stri_replace_all_regex)
-importFrom(stringi,stri_split_boundaries)
-importFrom(tibble,add_column)
-importFrom(tibble,tibble)
-importFrom(utils,head)
-importFrom(utils,unzip)
+importFrom(stringi,
+  stri_replace_all_charclass,
+  stri_replace_all_regex,
+  stri_split_boundaries
+)
+importFrom(tibble,
+  add_column,
+  tibble
+)
+importFrom(utils,
+  head,
+  unzip
+)

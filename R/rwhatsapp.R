@@ -26,7 +26,7 @@
 #' @importFrom tibble tibble
 #' @importFrom utils head unzip
 #'
-#' @examples
+#' @examplesIf identical(Sys.getenv("NOT_CRAN"), "true")
 #' history <- system.file("extdata", "sample.txt", package = "rwhatsapp")
 #' df <- rwa_read(history)
 rwa_read <- function(
