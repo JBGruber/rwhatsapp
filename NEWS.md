@@ -1,3 +1,7 @@
+# rwhatsapp 0.2.5
+
+* overhauled time parsing (#31)
+
 # rwhatsapp 0.2.4
 
 * Fixed vignette (#20) and class problem in lookup_emoji()
