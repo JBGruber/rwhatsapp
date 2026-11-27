@@ -1,5 +1,5 @@
 
-# rwhatsapp
+# rwhatsapp <img src="man/figures/logo.svg" align="right" height="139" alt="" />
 
 [![CRAN status](https://www.r-pkg.org/badges/version/rwhatsapp)](https://cran.r-project.org/package=rwhatsapp)
 [![Coverage Status](https://codecov.io/gh/JBGruber/rwhatsapp/branch/master/graph/badge.svg)](https://app.codecov.io/gh/JBGruber/rwhatsapp?branch=master)

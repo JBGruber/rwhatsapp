@@ -12,7 +12,7 @@ knitr::opts_chunk$set(
 ```
 
 
-# rwhatsapp
+# rwhatsapp <img src="man/figures/logo.svg" align="right" height="139" alt="" />
 
 <!-- badges: start -->
 [![CRAN status](https://www.r-pkg.org/badges/version/rwhatsapp)](https://cran.r-project.org/package=rwhatsapp)
