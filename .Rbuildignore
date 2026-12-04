@@ -21,3 +21,5 @@ README_cache
 ^binder$
 ^methodshub.qmd$
 ^LICENSE\.md$
+^\.claude$
+^LICENSE$
