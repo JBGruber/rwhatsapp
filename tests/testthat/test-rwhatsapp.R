@@ -816,7 +816,7 @@ test_that("See if author is converted correctly", {
         "13.07.17, 09:12:44: R: Yes, it was"
       )
     )$author,
-    structure(1:2, .Label = c("Johannes Gruber", "R"), class = "factor")
+    structure(1:2, levels = c("Johannes Gruber", "R"), class = "factor")
   )
   expect_equal(
     rwa_read(
@@ -825,7 +825,7 @@ test_that("See if author is converted correctly", {
         "13.07.17, 09:12:44 - R: Yes, it was"
       )
     )$author,
-    structure(1:2, .Label = c("Johannes Gruber", "R"), class = "factor")
+    structure(1:2, levels = c("Johannes Gruber", "R"), class = "factor")
   )
   expect_equal(
     rwa_read(
@@ -834,7 +834,7 @@ test_that("See if author is converted correctly", {
         "13.07.17, 10:36 PM - R: Yes, it was"
       )
     )$author,
-    structure(1:2, .Label = c("Johannes Gruber", "R"), class = "factor")
+    structure(1:2, levels = c("Johannes Gruber", "R"), class = "factor")
   )
   expect_equal(
     rwa_read(
@@ -844,7 +844,7 @@ test_that("See if author is converted correctly", {
       ),
       verbose = TRUE
     )$author,
-    structure(1:2, .Label = c("Johannes Gruber", "R"), class = "factor")
+    structure(1:2, levels = c("Johannes Gruber", "R"), class = "factor")
   )
   expect_equal(
     rwa_read(
@@ -854,7 +854,7 @@ test_that("See if author is converted correctly", {
         "13.07.17, 10:36 p.m.  - R: Yes, it was"
       )
     )$author,
-    structure(1:2, .Label = c("Johannes Gruber", "R"), class = "factor")
+    structure(1:2, levels = c("Johannes Gruber", "R"), class = "factor")
   )
   # multiple lines and time in message
   expect_equal(
@@ -868,7 +868,7 @@ test_that("See if author is converted correctly", {
       ),
       verbose = TRUE
     )$author,
-    structure(1:2, .Label = c("Johannes Gruber", "R"), class = "factor")
+    structure(1:2, levels = c("Johannes Gruber", "R"), class = "factor")
   )
 })
 
