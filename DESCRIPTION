@@ -1,6 +1,6 @@
 Package: rwhatsapp
 Title: Import and Handling for 'WhatsApp' Chat Logs
-Version: 0.2.5
+Version: 0.2.5.9000
 Authors@R: person("Johannes", "Gruber", email = "JohannesB.Gruber@gmail.com",
   role = c("aut", "cre"))
 Description: A straightforward, easy-to-use and robust parsing package which aims to
